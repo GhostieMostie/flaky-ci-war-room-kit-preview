@@ -29,6 +29,7 @@ Use it to turn failed checks into maintainer-ready reports with failure class, a
 
 - [Free CI failure triage checklist](./free-ci-failure-triage-checklist.md)
 - [Sample CI failure brief](./sample-ci-failure-brief.json)
+- [Request a CI template or workflow](https://github.com/GhostieMostie/flaky-ci-war-room-kit-preview/issues/1)
 
 ## Get The Full Kit
 
