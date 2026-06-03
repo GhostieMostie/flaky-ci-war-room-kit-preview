@@ -36,6 +36,7 @@ Use it when a failed check is blocking review and the thread needs evidence, not
 ## Free Preview
 
 - [Free CI failure triage checklist](./free-ci-failure-triage-checklist.md)
+- [Free CI failure classifier](./free-ci-failure-classifier.md)
 - [Sample CI failure brief](./sample-ci-failure-brief.json)
 - [Request a CI template or workflow](https://github.com/GhostieMostie/flaky-ci-war-room-kit-preview/issues/1)
 
@@ -67,6 +68,14 @@ auth-only
 ## Smallest Next Action
 
 Ask a maintainer to rerun from a trusted context before treating this as a code failure.
+```
+
+The new decision-card flow gives you a shorter first-pass answer before a full report:
+
+```md
+Classification: auth-only
+Decision: ask for trusted rerun before treating preview failure as code-actionable.
+Safe comment: forked PR cannot access protected Vercel token; source diff does not touch deploy config.
 ```
 
 ## Not The Right Kit?
