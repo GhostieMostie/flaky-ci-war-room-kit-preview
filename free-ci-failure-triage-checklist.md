@@ -54,4 +54,4 @@ A strong CI comment reduces uncertainty. A weak one just adds pressure.
 
 The full Flaky CI War Room Kit includes a no-dependency report generator, templates, Playwright/Cypress artifact checklist, quarantine plan, and maintainer-safe comments:
 
-https://buy.polar.sh/polar_cl_FLKYCI_PLACEHOLDER
+https://buy.polar.sh/polar_cl_O8W0JAM4YK7j1USSjXMFAMCtEdGYBQKbCfMo12Cswep

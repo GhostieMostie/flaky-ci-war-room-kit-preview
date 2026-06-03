@@ -36,7 +36,7 @@ Launch price: `$49`.
 
 Polar checkout:
 
-https://buy.polar.sh/polar_cl_FLKYCI_PLACEHOLDER
+https://buy.polar.sh/polar_cl_O8W0JAM4YK7j1USSjXMFAMCtEdGYBQKbCfMo12Cswep
 
 ## Responsible Use
 
