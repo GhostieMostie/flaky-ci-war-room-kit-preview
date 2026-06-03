@@ -2,7 +2,15 @@
 
 A practical CI failure triage system for GitHub Actions, Playwright, Cypress, and open-source PR review.
 
-Use it to turn failed checks into maintainer-ready reports with failure class, artifact links, retry evidence, owner guess, and the smallest useful next action.
+Use it when a failed check is blocking review and the thread needs evidence, not another vague "CI failed" comment. The kit turns failed checks into maintainer-ready reports with failure class, artifact links, retry evidence, owner guess, and the smallest useful next action.
+
+## Buy This If
+
+- A PR is blocked by red CI and nobody has classified the failure.
+- Playwright or Cypress failures might be flaky but need evidence before quarantine.
+- Vercel, Codecov, preview deploys, or protected secrets are failing on forks.
+- You need to explain why a failure is code-actionable, auth-only, infra-owned, flaky, or unknown.
+- You want a reusable report generator instead of rewriting CI comments from scratch.
 
 ## What It Helps With
 
@@ -31,11 +39,43 @@ Use it to turn failed checks into maintainer-ready reports with failure class, a
 - [Sample CI failure brief](./sample-ci-failure-brief.json)
 - [Request a CI template or workflow](https://github.com/GhostieMostie/flaky-ci-war-room-kit-preview/issues/1)
 
+## Before / After
+
+Weak CI comment:
+
+> CI is failing. Looks like Vercel/Playwright. Please rerun.
+
+War-room comment:
+
+> Failure class: auth-only preview deploy. Evidence: forked PR cannot access protected Vercel token; unit tests pass locally; no source diff touches deployment config. Smallest next action: maintainer rerun from trusted branch or ignore preview-only failure for review. Risk: if trusted rerun fails, reclassify as code-actionable.
+
+## Generated Output Shape
+
+The paid generator turns a JSON failure brief into a report folder. A short excerpt looks like this:
+
+```md
+## Failure Class
+
+auth-only
+
+## Evidence
+
+- Workflow: Vercel Preview
+- Forked PR has no access to protected deployment secret.
+- Local validation: npm test -- upload-validation
+
+## Smallest Next Action
+
+Ask a maintainer to rerun from a trusted context before treating this as a code failure.
+```
+
+## Not The Right Kit?
+
+If the problem is broader PR evidence, reproduction notes, bounty claim safety, and reviewer risk packaging, use the [Open-Source Maintainer CI and QA Kit](https://github.com/GhostieMostie/open-source-maintainer-ci-qa-kit-preview).
+
 ## Get The Full Kit
 
-Launch price: `$49`.
-
-Polar checkout:
+Full kit = generator + templates + workflows for turning one CI failure into a maintainer-ready action pack. Launch price: `$49`.
 
 https://buy.polar.sh/polar_cl_O8W0JAM4YK7j1USSjXMFAMCtEdGYBQKbCfMo12Cswep
 
