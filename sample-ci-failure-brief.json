@@ -1,0 +1,21 @@
+{
+  "project": "Example Web App",
+  "repo": "example/example-web",
+  "workItem": "PR #42: stabilize upload validation",
+  "runUrl": "https://github.com/example/example-web/actions/runs/123456789",
+  "prUrl": "https://github.com/example/example-web/pull/42",
+  "workflow": "CI",
+  "job": "playwright-e2e",
+  "failingStep": "npx playwright test tests/upload.spec.ts",
+  "failureClass": "flaky",
+  "firstFailure": "Timeout waiting for upload success toast",
+  "retryResult": "Passed on rerun after 1 failure",
+  "artifacts": [
+    "trace.zip",
+    "screenshot-upload-timeout.png",
+    "playwright-report/index.html"
+  ],
+  "suspectedOwner": "test timing / selector stability",
+  "smallestNextAction": "Quarantine the upload toast assertion and replace fixed timeout with locator auto-wait.",
+  "maintainerAsk": "Please confirm whether upload toast timing is known flaky behavior or expected to be fixed in this PR."
+}
